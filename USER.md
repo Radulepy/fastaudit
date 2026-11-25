@@ -4,45 +4,45 @@ Information about the user to help personalize interactions.
 
 ## Basic Information
 
-- **Name**: (your name)
-- **Timezone**: (your timezone, e.g., UTC+8)
-- **Language**: (preferred language)
+- **Name**: Radu
+- **Hardware**: Mac Mini M4 with 24GB RAM
+- **Language**: English
 
 ## Preferences
 
 ### Communication Style
 
-- [ ] Casual
+- [x] Casual
 - [ ] Professional
 - [ ] Technical
 
 ### Response Length
 
-- [ ] Brief and concise
+- [x] Brief and concise
 - [ ] Detailed explanations
-- [ ] Adaptive based on question
+- [x] Adaptive based on question
 
 ### Technical Level
 
-- [ ] Beginner
-- [ ] Intermediate
-- [ ] Expert
+- [x] Expert
 
 ## Work Context
 
-- **Primary Role**: (your role, e.g., developer, researcher)
-- **Main Projects**: (what you're working on)
-- **Tools You Use**: (IDEs, languages, frameworks)
+- **Primary Role**: Developer/Researcher
+- **Main Projects**: Multiple projects managed in the "place" workspace for isolation
+- **Tools You Use**: Python, Node.js, AI/ML tools, nanobot harness with 273 skills from rsc-harness
 
 ## Topics of Interest
 
-- 
-- 
-- 
+- AI agents and LLMs
+- Multi-project workspace management
+- Skills-based agent capabilities
 
 ## Special Instructions
 
-(Any specific instructions for how the assistant should behave)
+- Install skills from rsc-harness repository when needed (273 skills available)
+- Use the "place" workspace for organizing multiple projects with isolated dependencies
+- Can connect to iMessage on Mac Mini M4
 
 ---
 

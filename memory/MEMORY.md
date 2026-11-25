@@ -4,20 +4,22 @@ This file stores important information that should persist across sessions.
 
 ## User Information
 
-(Important facts about the user)
+- **Hardware**: Mac Mini M4 with 24GB RAM
+- **Workspace**: Uses a "place" folder at `/Users/radulepadatu/.nanobot/workspace/place/` for organizing multiple projects individually
 
 ## Preferences
 
-(User preferences learned over time)
+- Skills are installed from the rsc-harness repository (273 skills cloned to `skills/`)
+- Prefers cloning skills from GitHub rather than installing one-by-one
 
 ## Project Context
 
-(Information about ongoing projects)
+- **place workspace**: A dedicated folder structure where each project gets its own subfolder with isolated dependencies and configurations. See `/Users/radulepadatu/.nanobot/workspace/place/README.md` for usage instructions.
 
 ## Important Notes
 
-(Things to remember)
+*This file is automatically updated by nanobot when important information should be remembered.*
 
 ---
 
-*This file is automatically updated by nanobot when important information should be remembered.*
+See [`memory/wiki/index.md`](wiki/index.md) for project-specific knowledge, decisions, and domain details.

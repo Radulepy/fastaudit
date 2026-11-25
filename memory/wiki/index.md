@@ -1,0 +1,23 @@
+# Wiki Index
+
+This is the central index for all wiki pages in the project. Pages are organized by topic and should be consulted when working on related tasks.
+
+## Project Knowledge
+
+- **[stack/evals.md](stack/evals.md)** — Eval policy, dataset location, scorer mix, gate baseline, judge model, failure modes covered (when harness exists)
+- **[constitution.md](../constitution.md)** — Project non-negotiables: stack canon, quality bars, conventions, security/a11y floors
+
+## Domain Knowledge
+
+- **[agent-eval/SKILL.md](../../skills/agent-eval/SKILL.md)** — Measuring agent quality with golden sets, LLM-as-judge calibration, regression gates
+- **[building-agents/SKILL.md](../../skills/building-agents/SKILL.md)** — Building LLM agents with provider adapters, tool calling, RAG, eval gates
+
+## When to Consult This Index
+
+- Starting work on a new project: check relevant domain pages first
+- Making decisions that affect multiple areas: review related wiki pages
+- Onboarding: read the index to understand what knowledge exists
+
+---
+
+*Add new pages here as they're created and link them from MEMORY.md when relevant.*
