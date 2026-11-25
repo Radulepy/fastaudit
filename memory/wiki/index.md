@@ -4,6 +4,7 @@ This is the central index for all wiki pages in the project. Pages are organized
 
 ## Project Knowledge
 
+- **[fastaudit.md](fastaudit.md)** — FastAudit project with Next.js client, Express server, weekly blog automation, and 15+ integrated skills
 - **[stack/evals.md](stack/evals.md)** — Eval policy, dataset location, scorer mix, gate baseline, judge model, failure modes covered (when harness exists)
 - **[constitution.md](../constitution.md)** — Project non-negotiables: stack canon, quality bars, conventions, security/a11y floors
 
