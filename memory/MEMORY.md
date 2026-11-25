@@ -15,6 +15,7 @@ This file stores important information that should persist across sessions.
 ## Project Context
 
 - **place workspace**: A dedicated folder structure where each project gets its own subfolder with isolated dependencies and configurations. See `/Users/radulepadatu/.nanobot/workspace/place/README.md` for usage instructions.
+- **FastAudit project**: Cloned at `/Users/radulepadatu/.nanobot/workspace/fastaudit` with Next.js client and Express server repos. Blog automation runs weekly cron job (fastaudit-weekly-blog) every Monday 9:00 AM Europe/Berlin. Git configured as "Nano Bot" <radulepa@gmail.com>. Blog published at https://www.fastaudit.eu/blog/ with AI website audit tool guide (commit 28a61a7). Error logging system in place at `/Users/radulepadatu/.nanobot/workspace/fastaudit/logs/`. 15+ skills integrated into blog workflow: competitor-watch, market-research, customer-research, article-writing, seo-geo, accessibility, social-publisher, etc.
 
 ## Important Notes
 
