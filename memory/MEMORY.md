@@ -6,17 +6,21 @@ This file stores important information that should persist across sessions.
 
 - **Hardware**: Mac Mini M4 with 24GB RAM
 - **Workspace**: Uses a "place" folder at `/Users/radulepadatu/.nanobot/workspace/place/` for organizing multiple projects individually
+- **Devices**: Proxmark3 Easy device connected to Mac Mini M4 (serial port driver/enumeration may be needed)
+- **Integration**: Can connect to iMessage on Mac Mini M4
 
 ## Preferences
 
 - Skills are installed from the rsc-harness repository (273 skills cloned to `skills/`)
 - Prefers cloning skills from GitHub rather than installing one-by-one
+- Communication style: casual, brief and concise responses, expert technical level
 
 ## Project Context
 
 - **place workspace**: A dedicated folder structure where each project gets its own subfolder with isolated dependencies and configurations. See `/Users/radulepadatu/.nanobot/workspace/place/README.md` for usage instructions.
 - **FastAudit project**: Cloned at `/Users/radulepadatu/.nanobot/workspace/fastaudit` with Next.js client and Express server repos. Blog automation runs weekly cron job (fastaudit-weekly-blog) every Monday 9:00 AM Europe/Berlin. Git configured as "Nano Bot" <radulepa@gmail.com>. Blog published at https://www.fastaudit.eu/blog/ with AI website audit tool guide (commit 28a61a7). Error logging system in place at `/Users/radulepadatu/.nanobot/workspace/fastaudit/logs/`. 15+ skills integrated into blog workflow: competitor-watch, market-research, customer-research, article-writing, seo-geo, accessibility, social-publisher, etc.
 - **Blog research scope**: Covers both US and Europe companies/individuals/interests for visibility across EU and US markets.
+- **Rider-Info project**: Medical emergency QR platform for adventure riders at `/Users/radulepadatu/.nanobot/workspace/rider-info`. B2C subscription model (39-59 RON/month), target markets Romania/EU/US, technical stack React+TypeScript+Vite client + PHP server, GDPR-compliant. Landing pages: rider-info.ro (Romanian) and rider-info.com (international). Server cloned at `/Users/radulepadatu/.nanobot/workspace/rider-id-server` with Node.js + Express REST API, TypeScript, MySQL database, JWT authentication, Stripe payments, Resend email notifications.
 
 ## Important Notes
 
