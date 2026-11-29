@@ -38,6 +38,9 @@ The system triggers alerts when:
 - **Research frequency**: Twice daily (morning and evening Europe/Berlin time)
 - **Data freshness**: Real-time via yfinance and web searches
 
+## Recent Activity
+- **2026-11-29 10:00 CET**: portfolio-morning-research executed; 36 holdings live (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+
 ## Notes
 - Some Yahoo Finance requests may return 302 redirects when accessed via DuckDuckGo
 - Market flat days produce minimal movement alerts
