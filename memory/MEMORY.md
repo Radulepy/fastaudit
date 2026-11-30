@@ -26,6 +26,10 @@ This file stores important information that should persist across sessions.
 - **Portfolio monitoring system**: Created at `/Users/radulepadatu/.nanobot/workspace/place/portfolio/` with holdings.json containing 36 assets (27 USD, 4 EUR, 5 RON). Stock price tracking skill installed from NousResearch/hermes-agent/optional-skills/finance/stocks. Daily research cron jobs: portfolio-morning-research at 10:00 AM CET and portfolio-evening-research at 8:00 PM Europe/Berlin. Research script at `place/portfolio/research_daily.py` analyzes all holdings for buy opportunities on dips (>5% down) and new tech/energy/AI investment candidates. Uses yfinance for Yahoo Finance price data and DuckDuckGo for web searches.
 - **Portfolio research issues**: European tickers (IUSA, P911, VOW3, H2O, WINE) return 404 errors from Yahoo Finance; some web searches return 302 redirects when accessed via DuckDuckGo.
 
+## Notification System
+
+- **iMessage integration**: Outgoing iMessage notifications NOT functional - no macOS Messages API integration available in nanobot harness. Incoming iMessage works (phone → nanobot). Automated tasks currently deliver to `radulepa@gmail.com` via email instead of iMessage. User must choose alternative notification channel (email/Slack/Discord/Telegram) or install iMessage bridge app for outgoing messages.
+
 ## Important Notes
 
 *This file is automatically updated by nanobot when important information should be remembered.*
