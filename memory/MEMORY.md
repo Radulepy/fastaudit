@@ -30,6 +30,14 @@ This file stores important information that should persist across sessions.
 
 - **iMessage integration**: Outgoing iMessage notifications NOT functional - no macOS Messages API integration available in nanobot harness. Incoming iMessage works (phone → nanobot). Automated tasks currently deliver to `radulepa@gmail.com` via email instead of iMessage. User must choose alternative notification channel (email/Slack/Discord/Telegram) or install iMessage bridge app for outgoing messages.
 
+- **Notification principle**: SMS notifications ONLY for meaningful alerts (>5% stock moves, actionable insights) to avoid notification spam. Routine updates and stable market conditions do not trigger SMS.
+
+- **Portfolio research automation**: Sends SMS for buy/sell signals >5% and high volatility >8%. Morning (10 AM CET) and evening (8 PM Europe/Berlin) runs analyze 36 holdings (27 USD, 4 EUR, 5 RON). European tickers IUSA/P911/VOW3/H2O/WINE return 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing return 302 redirects.
+
+- **FastAudit blog automation**: Weekly cron job (fastaudit-weekly-blog) runs every Monday 9:00 AM Europe/Berlin. Sends tiny SMS "completed successfully" + blog URL link when publication completes.
+
+- **KronGarage competitor research**: Weekly cron job (id: a9ca440c) sends iMessage summaries with actionable market insights after each run.
+
 ## Important Notes
 
 *This file is automatically updated by nanobot when important information should be remembered.*
