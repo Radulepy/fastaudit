@@ -37,8 +37,11 @@ This file stores important information that should persist across sessions.
 - **FastAudit blog automation**: Weekly cron job (fastaudit-weekly-blog) runs every Monday 9:00 AM Europe/Berlin. Sends tiny SMS "completed successfully" + blog URL link when publication completes.
 
 - **KronGarage competitor research**: Weekly cron job (id: a9ca440c) sends iMessage summaries with actionable market insights after each run.
+
 - **KronWeb email automation**: nano@kronweb.ro configured with IMAP/SMTP authentication (mail.kronweb.ro:993/465 SSL); spam score optimized with SPF, DMARC headers; DKIM pending; footer script `~/nanobot/email-footer.py` with branding; config at `~/.nanobot/config.json`
+
 - **Romania Digital Clients research**: Daily automation (romania-daily-client-research, job ID: e3ac68a6) runs every day at 7:00 AM Europe/Berlin from `/Users/radulepadatu/.nanobot/workspace/place/romania-digital-clients/`; outputs `clients_YYYY-MM-DD.json`, `all_clients.json`, `research_summary.json`; uses DuckDuckGo for web searches; database includes 13 pre-populated Romanian tech companies with verified emails
+
 - **FastAudit blog repository**: GitHub repo at https://github.com/Radulepy/fastaudit.git with Next.js client + Express server deployed on Vercel; navbar component properly rendered on all blog post pages
 
 ## Important Notes
@@ -51,5 +54,6 @@ See [`memory/wiki/index.md`](wiki/index.md) for project-specific knowledge, deci
 
 ## Recent Activity Log
 
+- **2026-12-09 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
 - **2026-12-01 10:00 CET**: portfolio-morning-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
 - **2026-12-01 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
