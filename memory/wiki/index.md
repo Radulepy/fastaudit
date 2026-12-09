@@ -5,6 +5,8 @@ This is the central index for all wiki pages in the project. Pages are organized
 ## Project Knowledge
 
 - **[fastaudit.md](fastaudit.md)** — FastAudit project with Next.js client, Express server, weekly blog automation, and 15+ integrated skills
+- **[rider-info.md](rider-info.md)** — Rider-Info medical emergency QR platform for adventure riders
+- **[krongarage.md](krongarage.md)** — KronGarage self-storage facility project in Brașov
 
 ## Domain Knowledge
 
