@@ -7,7 +7,6 @@ This file stores important information that should persist across sessions.
 - **Hardware**: Mac Mini M4 with 24GB RAM
 - **Workspace**: Uses a "place" folder at `/Users/radulepadatu/.nanobot/workspace/place/` for organizing multiple projects individually
 - **Devices**: Proxmark3 Easy device connected to Mac Mini M4 (serial port driver/enumeration may be needed)
-- **Integration**: Can connect to iMessage on Mac Mini M4
 
 ## Preferences
 

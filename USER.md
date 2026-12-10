@@ -42,7 +42,7 @@ Information about the user to help personalize interactions.
 
 - Install skills from rsc-harness repository when needed (273 skills available)
 - Use the "place" workspace for organizing multiple projects with isolated dependencies
-- Can connect to iMessage on Mac Mini M4
+- Phone: +40749291464 (contact name: "Radu")
 
 ---
 
