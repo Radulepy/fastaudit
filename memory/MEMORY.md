@@ -51,9 +51,4 @@ This file stores important information that should persist across sessions.
 
 See [`memory/wiki/index.md`](wiki/index.md) for project-specific knowledge, decisions, and domain details.
 
-## Recent Activity Log
 
-- **2026-12-10 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
-- **2026-12-09 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
-- **2026-12-01 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
-- **2026-12-01 10:00 CET**: portfolio-morning-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
