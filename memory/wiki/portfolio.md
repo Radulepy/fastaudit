@@ -39,13 +39,25 @@ The system triggers alerts when:
 - **Data freshness**: Real-time via yfinance and web searches
 
 ## Recent Activity
-- **2026-11-29 10:00 CET**: portfolio-morning-research executed; 36 holdings live (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-11 10:00 CET**: portfolio-morning-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
+- **2026-12-10 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
+- **2026-12-09 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing returned 302 redirects
+- **2026-12-08 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-07 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-06 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-05 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-04 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-03 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-02 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-01 20:00 CET**: portfolio-evening-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
+- **2026-12-01 10:00 CET**: portfolio-morning-research executed; 36 holdings analyzed (27 USD, 4 EUR, 5 RON); European tickers IUSA/P911/VOW3/H2O/WINE returned 404 from Yahoo Finance
 
 ## Notes
 - Some Yahoo Finance requests may return 302 redirects when accessed via DuckDuckGo
 - Market flat days produce minimal movement alerts
 - System focuses on long-term growth opportunities in tech, energy, AI, housing, and semiconductors sectors
+- European tickers (IUSA, P911, VOW3, H2O, WINE) consistently return 404 errors from Yahoo Finance - known limitation
 
 ---
 
-*Last updated: November 2026*
+*Last updated: December 2026*
