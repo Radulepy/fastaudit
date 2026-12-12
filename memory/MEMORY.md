@@ -50,5 +50,3 @@ This file stores important information that should persist across sessions.
 ---
 
 See [`memory/wiki/index.md`](wiki/index.md) for project-specific knowledge, decisions, and domain details.
-
-
