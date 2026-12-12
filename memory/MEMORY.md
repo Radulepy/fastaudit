@@ -39,7 +39,7 @@ This file stores important information that should persist across sessions.
 
 - **KronWeb email automation**: nano@kronweb.ro configured with IMAP/SMTP authentication (mail.kronweb.ro:993/465 SSL); spam score optimized with SPF, DMARC headers; DKIM pending; footer script `~/nanobot/email-footer.py` with branding; config at `~/.nanobot/config.json`
 
-- **Romania Digital Clients research**: Daily automation (romania-daily-client-research, job ID: e3ac68a6) runs every day at 7:00 AM Europe/Berlin from `/Users/radulepadatu/.nanobot/workspace/place/romania-digital-clients/`; outputs `clients_YYYY-MM-DD.json`, `all_clients.json`, `research_summary.json`; uses pre-populated database of 13 Romanian tech companies with verified emails as primary approach; DuckDuckGo web searches available for additional research
+- **Romania Digital Clients research**: Daily automation (romania-daily-client-research, job ID: e3ac68a6) runs every day at 7:00 AM Europe/Berlin from `/Users/radulepadatu/.nanobot/workspace/place/romania-digital-clients/`; outputs `clients_YYYY-MM-DD.json`, `all_clients.json`, `research_summary.json`; uses pre-populated database of 13 Romanian tech companies with verified emails as primary approach; DuckDuckGo web searches available for additional research (ddgs library replaced with duckduckgo-search due to LibreSSL 2.8.3 incompatibility)
 
 - **FastAudit blog repository**: GitHub repo at https://github.com/Radulepy/fastaudit.git with Next.js client + Express server deployed on Vercel; navbar component (`<Navbar />`) added to all blog post pages (zIndex: 100, position: relative) for consistent navigation visibility
 
