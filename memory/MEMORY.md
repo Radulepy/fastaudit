@@ -43,8 +43,6 @@ This file stores important information that should persist across sessions.
 
 - **FastAudit blog repository**: GitHub repo at https://github.com/Radulepy/fastaudit.git with Next.js client + Express server deployed on Vercel; navbar component (`<Navbar />`) added to all blog post pages (zIndex: 100, position: relative) for consistent navigation visibility
 
-- **Dream agent**: Background knowledge consolidation agent that reviews conversation history and updates memory. Consult wiki/[dream.md](wiki/dream.md) for details.
-
 ## Important Notes
 
 *This file is automatically updated by nanobot when important information should be remembered.*
