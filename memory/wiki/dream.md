@@ -1,73 +1,133 @@
-# Dream Agent
+# Dream Agent Knowledge Consolidation
 
 ## Purpose
 
-Dream is a background knowledge consolidation agent that reviews conversation history and updates memory files to maintain accurate, non-redundant long-term knowledge across sessions.
+Dream is a special agent that reviews conversation history and consolidates knowledge into memory files. It operates on the principle of **consolidation, not duplication** - ensuring each fact exists in one place only.
 
-## When It Runs
+## When Dream Runs
 
-- Periodically during active nanobot sessions
-- After significant project changes or configuration updates
-- When conversation history contains duplicate or outdated facts
+- Periodic knowledge consolidation sessions
+- After major project changes or migrations
+- When duplicate/fragmented records accumulate in history
 
-## What It Does
+## What Dream Does
 
-1. **Reads conversation history** from `/Users/radulepadatu/.nanobot/workspace/memory/history.jsonl`
-2. **Consolidates knowledge** by identifying:
-   - Duplicate entries across MEMORY.md, SOUL.md, USER.md
-   - Outdated or superseded facts
-   - Facts that don't belong in long-term memory (routine progress, one-off incidents)
-3. **Updates memory files** with focused edits:
-   - Removes duplicates while preserving essential context
-   - Adds new standing rules when needed
-   - Updates wiki index with new domain knowledge pages
-4. **Verifies changes** before reporting completion
+### Consolidates History into Memory
 
-## What It Saves (and What Not To Save)
+Dream reads the conversation history (history.jsonl) and extracts:
+- **Permanent facts**: User identity, preferences, hardware
+- **Durable knowledge**: Project constraints, decisions, architecture
+- **Ephemeral state**: Active tasks, current objectives, recent completions
 
-### ✅ Save to Memory
-- Standing facts about user identity, preferences, and hardware
-- Project constraints, decisions, and their rationale
-- Domain-specific rules that apply across tasks
-- Stable automation configurations and cron job details
+### Where Information Belongs
 
-### ❌ Leave in History
-- Routine progress updates (e.g., "cron job completed successfully")
-- One-off incidents or temporary states
-- Readily available reference material
-- Session-specific ephemeral data
-
-## Memory File Responsibilities
-
-| File | What Goes Here |
-|------|-----------------|
+| Location | What Goes Here |
+|----------|-----------------|
 | `SOUL.md` | Standing rules for agent behavior across all tasks |
 | `USER.md` | User identity, preferences, communication style |
-| `MEMORY.md` | Stable facts needed across tasks (not routine progress) |
-| `wiki/` | Project-specific knowledge and domain details |
+| `MEMORY.md` | Stable facts needed across unrelated tasks |
+| `memory/wiki/` | Project-specific knowledge and domain details |
+| History | Routine progress, one-off incidents, reference material |
+
+### Memory Tag System
+
+Dream uses tags to classify information:
+
+- **[permanent]**: User identity, preferences, standing rules (unless corrected)
+- **[durable]**: Project knowledge that remains true while active
+- **[ephemeral]**: Active state needed to resume work across conversations
+- **[correction]**: Replaces older conflicting fact at same scope
+- **[skip]**: Audit-only; do not save
+
+### Tag Removal
+
+Dream **always strips bracketed tags** before saving to memory files. Tags are only for Dream's internal processing.
+
+## Memory File Structure
+
+### SOUL.md
+- Core principles for agent behavior
+- How the agent should communicate and act
+- Standing rules that apply across all tasks
+
+### USER.md
+- User identity (name, hardware, language)
+- Communication preferences (style, response length, technical level)
+- Work context (role, tools, topics of interest)
+- Special instructions for this workspace
+
+### MEMORY.md
+- Facts needed across unrelated tasks
+- Project summaries and automation systems
+- Notification system configuration
+- Known issues and blockers
+
+### memory/wiki/
+- Project-specific knowledge (fastaudit.md, rider-info.md, etc.)
+- Domain expertise (skills documentation)
+- Decision records and architecture notes
+
+## Dream's Workflow
+
+1. **Read history**: Load all pending records from history.jsonl
+2. **Classify facts**: Determine permanence and scope for each fact
+3. **Consolidate**: Merge duplicate information into single source of truth
+4. **Update memory**: Write consolidated facts to appropriate files
+5. **Verify links**: Ensure relative Markdown links are correct
+6. **Report completion**: Confirm changes or state none were needed
 
 ## Example Consolidation
 
-**Before (duplicate entries):**
+**Before (fragmented in history)**:
+- Record 1: "iMessage outgoing NOT functional"
+- Record 2: "iMessage notifications blocked - no macOS API"
+- Record 3: "Must use email/Slack/Discord alternative"
+
+**After (consolidated in MEMORY.md)**:
 ```
-[durable] Portfolio holdings.json contains 36 assets...
-[durable] European tickers IUSA/P911/VOW3/H2O/WINE return 404...
-[durable] Portfolio holdings.json contains 36 assets...
-[durable] European tickers IUSA/P911/VOW3/H2O/WINE return 404...
+- **iMessage integration**: Outgoing iMessage notifications NOT functional 
+  - no macOS Messages API integration available in nanobot harness
+  - Incoming iMessage works (phone → nanobot)
+  - Automated tasks deliver to radulepa@gmail.com via email
+  - User must choose alternative notification channel 
+    (email/Slack/Discord/Telegram) or install iMessage bridge app
 ```
 
-**After (consolidated):**
-```
-[durable] Portfolio holdings.json contains 36 assets (27 USD, 4 EUR, 5 RON) in /Users/radulepadatu/.nanobot/workspace/place/portfolio/
-[durable] European tickers IUSA/P911/VOW3/H2O/WINE return 404 from Yahoo Finance; web searches for AI stocks/semiconductors/energy/housing return 302 redirects
-```
+## Current State (as of Dec 2026)
 
-## Consult This Page When
+### Active Projects
 
-- Dream agent is running and you want to understand its purpose
-- You need to know what facts belong in long-term memory vs. history
-- You're reviewing memory files and want the consolidation rules
+1. **FastAudit**: Weekly blog automation, 15+ skills integrated
+2. **Rider-Info**: Medical QR platform for adventure riders
+3. **KronGarage**: Brașov self-storage facility with competitor research
+4. **Portfolio**: 36 holdings tracked with daily research cron jobs
+5. **Romania Digital Clients**: Daily B2B lead research automation
+
+### Known Issues
+
+- European tickers (IUSA, P911, VOW3, H2O, WINE) return 404 from Yahoo Finance
+- DuckDuckGo web searches return 302 redirects for AI stocks/semiconductors
+- Romania digital clients research rate-limited by DuckDuckGo
+- iMessage outgoing notifications not functional (no macOS API)
+
+### Automation Cadence
+
+| Job ID | Name | Schedule | Purpose |
+|--------|------|----------|---------|
+| fastaudit-weekly-blog | FastAudit blog | Mon 9:00 AM CET | Weekly blog posts |
+| a9ca440c | KronGarage competitor research | Weekly | Brașov garage market intel |
+| portfolio-morning-research | Portfolio morning | Daily 10:00 AM CET | Stock price tracking |
+| portfolio-evening-research | Portfolio evening | Daily 8:00 PM CET | Stock price tracking |
+| romania-daily-client-research (e3ac68a6) | Romania clients | Daily 7:00 AM CET | B2B lead research |
+
+## Notes for Future Dream Sessions
+
+- Always check existing memory files before adding new facts
+- Remove duplicate entries from history when consolidating
+- Keep ephemeral state in topic-specific notes, not resident memory
+- Strip all bracketed tags ([permanent], [durable], etc.) before saving
+- Verify relative Markdown links are correct after edits
 
 ---
 
-*This page documents the Dream agent's role in maintaining accurate, non-redundant knowledge across nanobot sessions.*
+*This page documents the Dream agent's role and knowledge consolidation process.*

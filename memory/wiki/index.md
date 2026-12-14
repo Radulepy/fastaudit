@@ -12,7 +12,7 @@ This is the central index for all wiki pages in the project. Pages are organized
 
 - **[agent-eval/SKILL.md](../../skills/agent-eval/SKILL.md)** — Measuring agent quality with golden sets, LLM-as-judge calibration, regression gates
 - **[building-agents/SKILL.md](../../skills/building-agents/SKILL.md)** — Building LLM agents with provider adapters, tool calling, RAG, eval gates
-- **[dream.md](dream.md)** — Dream agent background knowledge consolidation and memory management
+- **[dream.md](dream.md)** — Dream agent: consolidates conversation history into memory, manages knowledge tags, prevents duplication
 - **[email.md](email.md)** — KronWeb email automation with SPF/DMARC/DKIM configuration and branding rules
 - **[romania-digital-clients.md](romania-digital-clients.md)** — Romania digital clients research automation with pre-populated company database
 
