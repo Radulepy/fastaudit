@@ -24,6 +24,8 @@ This file stores important information that should persist across sessions.
 - **KronGarage competitor research**: Weekly cron job (id: a9ca440c) runs competitor research on Brașov and Romania garage facilities with iMessage conclusion summary after each run.
 - **Portfolio monitoring system**: Created at `/Users/radulepadatu/.nanobot/workspace/place/portfolio/` with holdings.json containing 36 assets (27 USD, 4 EUR, 5 RON). Stock price tracking skill installed from NousResearch/hermes-agent/optional-skills/finance/stocks. Daily research cron jobs: portfolio-morning-research at 10:00 AM CET and portfolio-evening-research at 8:00 PM Europe/Berlin. Research script at `place/portfolio/research_daily.py` analyzes all holdings for buy opportunities on dips (>5% down) and new tech/energy/AI investment candidates. Uses yfinance for Yahoo Finance price data and DuckDuckGo for web searches.
 - **Portfolio research issues**: European tickers (IUSA, P911, VOW3, H2O, WINE) return 404 errors from Yahoo Finance; some web searches return 302 redirects when accessed via DuckDuckGo.
+- **KronWeb email automation**: nano@kronweb.ro configured with IMAP/SMTP authentication (mail.kronweb.ro:993/465 SSL); spam score optimized with SPF, DMARC headers; DKIM pending; footer script `~/nanobot/email-footer.py` with branding; config at `~/.nanobot/config.json`
+- **Romania Digital Clients research**: Daily automation (romania-daily-client-research, job ID: e3ac68a6) runs every day at 7:00 AM Europe/Berlin from `/Users/radulepadatu/.nanobot/workspace/place/romania-digital-clients/`; outputs `clients_YYYY-MM-DD.json`, `all_clients.json`, `research_summary.json`; uses pre-populated database of 13 Romanian tech companies with verified emails as primary approach; DuckDuckGo web searches available for additional research (ddgs library replaced with duckduckgo-search due to LibreSSL 2.8.3 incompatibility); currently rate-limited by DuckDuckGo from testing but production-ready for scheduled execution
 
 ## Notification System
 
@@ -36,12 +38,6 @@ This file stores important information that should persist across sessions.
 - **FastAudit blog automation**: Weekly cron job (fastaudit-weekly-blog) runs every Monday 9:00 AM Europe/Berlin. Sends tiny SMS "completed successfully" + blog URL link when publication completes.
 
 - **KronGarage competitor research**: Weekly cron job (id: a9ca440c) sends iMessage summaries with actionable market insights after each run.
-
-- **KronWeb email automation**: nano@kronweb.ro configured with IMAP/SMTP authentication (mail.kronweb.ro:993/465 SSL); spam score optimized with SPF, DMARC headers; DKIM pending; footer script `~/nanobot/email-footer.py` with branding; config at `~/.nanobot/config.json`
-
-- **Romania Digital Clients research**: Daily automation (romania-daily-client-research, job ID: e3ac68a6) runs every day at 7:00 AM Europe/Berlin from `/Users/radulepadatu/.nanobot/workspace/place/romania-digital-clients/`; outputs `clients_YYYY-MM-DD.json`, `all_clients.json`, `research_summary.json`; uses pre-populated database of 13 Romanian tech companies with verified emails as primary approach; DuckDuckGo web searches available for additional research (ddgs library replaced with duckduckgo-search due to LibreSSL 2.8.3 incompatibility); currently rate-limited by DuckDuckGo from testing but production-ready for scheduled execution
-
-- **FastAudit blog repository**: GitHub repo at https://github.com/Radulepy/fastaudit.git with Next.js client + Express server deployed on Vercel; navbar component (`<Navbar />`) added to all blog post pages (zIndex: 100, position: relative) for consistent navigation visibility; navbar visibility issue resolved and pushed to GitHub main branch
 
 ## Important Notes
 
